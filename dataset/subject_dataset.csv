@@ -1,0 +1,41 @@
+Text,Subject
+"Python supports functions, loops and variables",Python
+"Python is used for data science and automation",Python
+"Python uses indentation to define code blocks",Python
+"NumPy and Pandas are Python libraries",Python
+"Python supports lists dictionaries and tuples",Python
+"Java supports object oriented programming",Java
+"Java uses classes and objects",Java
+"Java supports inheritance and polymorphism",Java
+"JVM executes Java bytecode",Java
+"Java is used to develop enterprise applications",Java
+"DBMS is used to manage databases",DBMS
+"SQL is used to retrieve database records",DBMS
+"Database normalization reduces data redundancy",DBMS
+"Primary keys uniquely identify database records",DBMS
+"Foreign keys establish relationships between tables",DBMS
+"Algebra is a branch of mathematics",Mathematics
+"Matrices contain rows and columns",Mathematics
+"Calculus studies derivatives and integrals",Mathematics
+"Probability measures the likelihood of events",Mathematics
+"Geometry studies shapes and angles",Mathematics
+"TCP is a transport layer protocol",Computer Networks
+"IP addresses identify devices on networks",Computer Networks
+"Routers forward packets between networks",Computer Networks
+"DNS translates domain names into IP addresses",Computer Networks
+"HTTP is used for web communication",Computer Networks
+"Operating systems manage computer resources",Operating Systems
+"Process scheduling manages CPU execution",Operating Systems
+"Threads are units of execution",Operating Systems
+"Memory management allocates computer memory",Operating Systems
+"Deadlock occurs when processes wait indefinitely",Operating Systems
+"Machine learning models learn patterns from data",Machine Learning
+"Supervised learning uses labeled training data",Machine Learning
+"Regression predicts continuous numerical values",Machine Learning
+"Classification predicts categories",Machine Learning
+"Decision trees are machine learning algorithms",Machine Learning
+"Artificial intelligence develops intelligent machines",Artificial Intelligence
+"Neural networks are inspired by biological neurons",Artificial Intelligence
+"AI systems perform tasks requiring human intelligence",Artificial Intelligence
+"Natural language processing helps computers understand text",Artificial Intelligence
+"Computer vision enables machines to analyze images",Artificial Intelligence
